@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Demonstração de layout institucional para uma empresa do setor de construção.">
+    <meta name="theme-color" content="#17212b">
+    <title>Demonstração de site para construção</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#inicio" aria-label="Início da demonstração">
+                <span class="brand-symbol"><i class="bi bi-buildings" aria-hidden="true"></i></span>
+                <span class="brand-label">CONSTRUÇÃO<small>MODELO DEMONSTRATIVO</small></span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="primary-navigation">
+                <i class="bi bi-list" aria-hidden="true"></i>
+            </button>
+
+            <nav class="primary-navigation" id="primary-navigation" aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#projetos">Projetos</a>
+                <a class="nav-contact" href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+                <p class="eyebrow"><span></span> MODELO DEMONSTRATIVO</p>
+                <h1>Seu projeto merece uma base <span>forte.</span></h1>
+                <p class="hero-description">
+                    Da primeira ideia ao acabamento, transformamos planos em espaços feitos para durar.
+                    Conte com uma equipe comprometida com qualidade, transparência e cuidado em cada etapa.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#contato">
+                        Solicite um orçamento <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="button button-quiet" href="#servicos">Conheça nossos serviços</a>
+                </div>
+                <div class="hero-proof">
+                    <span class="proof-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></span>
+                    <p><strong>Qualidade em cada detalhe</strong><br>Compromisso do planejamento à entrega.</p>
+                </div>
+            </div>
+            <a class="scroll-cue" href="#sobre" aria-label="Rolar para conhecer a empresa">
+                <i class="bi bi-arrow-down" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <section class="about section-space" id="sobre">
+            <div class="container about-grid">
+                <div class="about-gallery reveal">
+                    <img class="about-image about-image-main" src="assets/casa-frontal.jpg"
+                        alt="Fachada contemporânea de uma residência" loading="lazy" decoding="async">
+                    <img class="about-image about-image-secondary" src="assets/casa-fundo.jpg"
+                        alt="Área externa residencial com jardim" loading="lazy" decoding="async">
+                    <span class="image-caption"><i class="bi bi-house-heart" aria-hidden="true"></i> Projetos pensados
+                        para viver bem</span>
+                </div>
+                <div class="about-copy reveal">
+                    <p class="eyebrow eyebrow-dark">SOBRE ESTE MODELO</p>
+                    <h2>Planejamento cuidadoso. <span>Resultados duradouros.</span></h2>
+                    <p>
+                        Esta página demonstra uma apresentação institucional para o setor de construção, com espaços
+                        para explicar serviços, diferenciais e etapas de um projeto.
+                    </p>
+                    <p>
+                        Os textos e informações foram generalizados para esta demonstração. Substitua-os pelo conteúdo
+                        apropriado antes de publicar o site.
+                    </p>
+                    <a class="text-link" href="#servicos">Conheça as seções do modelo
+                        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="container values-grid">
+                <article class="value-card reveal">
+                    <span class="value-icon"><i class="bi bi-patch-check" aria-hidden="true"></i></span>
+                    <div>
+                        <h3>Qualidade</h3>
+                        <p>Materiais e execução escolhidos com atenção a cada detalhe.</p>
+                    </div>
+                </article>
+                <article class="value-card reveal">
+                    <span class="value-icon"><i class="bi bi-calendar2-check" aria-hidden="true"></i></span>
+                    <div>
+                        <h3>Pontualidade</h3>
+                        <p>Planejamento claro e comunicação durante todas as etapas.</p>
+                    </div>
+                </article>
+                <article class="value-card reveal">
+                    <span class="value-icon"><i class="bi bi-hand-thumbs-up" aria-hidden="true"></i></span>
+                    <div>
+                        <h3>Confiança</h3>
+                        <p>Uma parceria transparente desde o primeiro contato.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="services section-space" id="servicos">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">SEÇÕES DE SERVIÇOS</p>
+                    <h2>Soluções para tirar seus planos do papel</h2>
+                    <p>Serviços completos para cada fase do seu projeto.</p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="service-image service-image-commercial" aria-hidden="true">
+                            <img src="assets/construcao-comercial.jpg" alt="" loading="lazy" decoding="async">
+                            <span class="service-icon"><i class="bi bi-buildings" aria-hidden="true"></i></span>
+                        </div>
+                        <div class="service-copy">
+                            <h3>Construção comercial</h3>
+                            <p>Ambientes comerciais planejados para unir funcionalidade, eficiência e uma boa
+                                experiência para todos.</p>
+                            <a href="#contato" aria-label="Solicitar orçamento para construção comercial">
+                                Saiba mais <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-image service-image-renovation" aria-hidden="true">
+                            <img src="assets/reformas-ampliacoes.jpg" alt="" loading="lazy" decoding="async">
+                            <span class="service-icon"><i class="bi bi-tools" aria-hidden="true"></i></span>
+                        </div>
+                        <div class="service-copy">
+                            <h3>Reformas e ampliações</h3>
+                            <p>Renovação de ambientes, ampliações e melhorias para adaptar os espaços à sua rotina.</p>
+                            <a href="#contato" aria-label="Solicitar orçamento para reformas e ampliações">
+                                Saiba mais <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-image service-image-planning" aria-hidden="true">
+                            <img src="assets/projetos-arquitetonicos.jpg" alt="" loading="lazy" decoding="async">
+                            <span class="service-icon"><i class="bi bi-rulers" aria-hidden="true"></i></span>
+                        </div>
+                        <div class="service-copy">
+                            <h3>Projetos arquitetônicos</h3>
+                            <p>Projetos personalizados e orientação técnica para planejar cada espaço com clareza.</p>
+                            <a href="#contato" aria-label="Solicitar orçamento para projeto arquitetônico">
+                                Saiba mais <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects section-space" id="projetos">
+            <div class="container">
+                <div class="section-heading section-heading-row reveal">
+                    <div>
+                        <p class="eyebrow eyebrow-dark">GALERIA DE PROJETOS</p>
+                        <h2>Explore as imagens e detalhes de cada projeto</h2>
+                    </div>
+                    <p>Use as miniaturas para alternar as imagens e as setas para navegar pelos projetos.</p>
+                </div>
+
+                <div class="portfolio-carousel reveal" aria-label="Galeria demonstrativa de projetos">
+                    <button class="carousel-control carousel-previous" type="button" aria-label="Projetos anteriores">
+                        <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                    </button>
+                    <div class="portfolio-viewport">
+                        <div class="portfolio-track">
+                            <article class="portfolio-card">
+                                <div class="project-gallery">
+                                    <div class="project-main-image">
+                                        <img src="assets/casa-frontal.jpg" alt="Vista externa de residência contemporânea"
+                                            loading="lazy" decoding="async">
+                                        <span class="project-image-label">Projeto demonstrativo</span>
+                                    </div>
+                                    <div class="project-thumbnails" aria-label="Imagens da residência">
+                                        <button class="project-thumbnail is-active" type="button"
+                                            aria-label="Ver fachada da residência" aria-pressed="true"
+                                            data-image="assets/casa-frontal.jpg"
+                                            data-alt="Vista externa de residência contemporânea">
+                                            <img src="assets/casa-frontal.jpg" alt="" loading="lazy" decoding="async">
+                                        </button>
+                                        <button class="project-thumbnail" type="button"
+                                            aria-label="Ver área externa da residência" aria-pressed="false"
+                                            data-image="assets/casa-fundo.jpg"
+                                            data-alt="Área externa residencial com piscina e jardim">
+                                            <img src="assets/casa-fundo.jpg" alt="" loading="lazy" decoding="async">
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="portfolio-card-content">
+                                    <p class="project-category">Residencial</p>
+                                    <h3>Residência contemporânea</h3>
+                                    <p class="project-description">Exemplo de apresentação de uma obra residencial e
+                                        dos espaços que compõem o projeto.</p>
+                                    <ul class="project-details">
+                                        <li><i class="bi bi-house" aria-hidden="true"></i> Construção residencial</li>
+                                        <li><i class="bi bi-aspect-ratio" aria-hidden="true"></i> Área conforme projeto</li>
+                                        <li><i class="bi bi-door-open" aria-hidden="true"></i> Ambientes personalizáveis</li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article class="portfolio-card">
+                                <div class="project-gallery">
+                                    <div class="project-main-image">
+                                        <img src="assets/construcao-comercial.jpg" alt="Edifício comercial em construção"
+                                            loading="lazy" decoding="async">
+                                        <span class="project-image-label">Projeto demonstrativo</span>
+                                    </div>
+                                    <div class="project-thumbnails" aria-label="Imagens do projeto comercial">
+                                        <button class="project-thumbnail is-active" type="button"
+                                            aria-label="Ver edifício comercial em construção" aria-pressed="true"
+                                            data-image="assets/construcao-comercial.jpg"
+                                            data-alt="Edifício comercial em construção">
+                                            <img src="assets/construcao-comercial.jpg" alt="" loading="lazy"
+                                                decoding="async">
+                                        </button>
+                                        <button class="project-thumbnail" type="button"
+                                            aria-label="Ver projeto arquitetônico comercial" aria-pressed="false"
+                                            data-image="assets/projetos-arquitetonicos.jpg"
+                                            data-alt="Edifício comercial de arquitetura contemporânea">
+                                            <img src="assets/projetos-arquitetonicos.jpg" alt="" loading="lazy"
+                                                decoding="async">
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="portfolio-card-content">
+                                    <p class="project-category">Comercial</p>
+                                    <h3>Espaço comercial</h3>
+                                    <p class="project-description">Exemplo de galeria para mostrar diferentes vistas de
+                                        uma construção comercial.</p>
+                                    <ul class="project-details">
+                                        <li><i class="bi bi-buildings" aria-hidden="true"></i> Construção comercial</li>
+                                        <li><i class="bi bi-rulers" aria-hidden="true"></i> Soluções funcionais</li>
+                                        <li><i class="bi bi-palette" aria-hidden="true"></i> Acabamentos personalizáveis</li>
+                                    </ul>
+                                </div>
+                            </article>
+
+                            <article class="portfolio-card">
+                                <div class="project-gallery">
+                                    <div class="project-main-image">
+                                        <img src="assets/reformas-ampliacoes.jpg"
+                                            alt="Edifício comercial em processo de reforma" loading="lazy"
+                                            decoding="async">
+                                        <span class="project-image-label">Projeto demonstrativo</span>
+                                    </div>
+                                    <div class="project-thumbnails" aria-label="Imagens de reforma e ampliação">
+                                        <button class="project-thumbnail is-active" type="button"
+                                            aria-label="Ver reforma em andamento" aria-pressed="true"
+                                            data-image="assets/reformas-ampliacoes.jpg"
+                                            data-alt="Edifício comercial em processo de reforma">
+                                            <img src="assets/reformas-ampliacoes.jpg" alt="" loading="lazy"
+                                                decoding="async">
+                                        </button>
+                                        <button class="project-thumbnail" type="button"
+                                            aria-label="Ver outra vista da reforma" aria-pressed="false"
+                                            data-image="assets/construcao-comercial.jpg"
+                                            data-alt="Vista de estrutura de edifício comercial">
+                                            <img src="assets/construcao-comercial.jpg" alt="" loading="lazy"
+                                                decoding="async">
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="portfolio-card-content">
+                                    <p class="project-category">Reformas</p>
+                                    <h3>Reforma e ampliação</h3>
+                                    <p class="project-description">Exemplo de ficha para apresentar etapas e imagens de
+                                        uma reforma ou ampliação.</p>
+                                    <ul class="project-details">
+                                        <li><i class="bi bi-tools" aria-hidden="true"></i> Reforma e ampliação</li>
+                                        <li><i class="bi bi-card-image" aria-hidden="true"></i> Galeria de imagens</li>
+                                        <li><i class="bi bi-chat-square-text" aria-hidden="true"></i> Detalhes do projeto</li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <button class="carousel-control carousel-next" type="button" aria-label="Próximos projetos">
+                        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+                <div class="carousel-pagination" aria-label="Selecionar projeto"></div>
+                <p class="gallery-note">Textos e especificações são exemplos genéricos; as fotografias foram mantidas
+                    do material fornecido.</p>
+            </div>
+        </section>
+
+        <section class="contact section-space" id="contato">
+            <div class="container contact-grid">
+                <div class="contact-copy reveal">
+                    <p class="eyebrow">MODELO INDEPENDENTE</p>
+                    <h2>Uma estrutura pronta para receber seu próprio conteúdo.</h2>
+                    <p>Esta demonstração não representa uma empresa real e não inclui nomes próprios nem dados de
+                        contato.</p>
+                </div>
+
+                <div class="demo-card reveal">
+                    <span class="demo-card-icon"><i class="bi bi-shield-lock" aria-hidden="true"></i></span>
+                    <h3>Sem coleta de dados</h3>
+                    <p>Não há formulário ativo, armazenamento ou envio de informações nesta página.</p>
+                    <a class="button button-primary" href="#inicio">Voltar ao início
+                        <i class="bi bi-arrow-up" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <a class="brand footer-brand" href="#inicio" aria-label="Voltar ao início">
+                <span class="brand-symbol"><i class="bi bi-buildings" aria-hidden="true"></i></span>
+                <span class="brand-label">CONSTRUÇÃO<small>MODELO DEMONSTRATIVO</small></span>
+            </a>
+            <p>Modelo demonstrativo para um site institucional do setor de construção.</p>
+            <a class="footer-back" href="../../index.html">Voltar ao portfólio
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </a>
+        </div>
+        <div class="container footer-bottom">
+            <span>© <span id="current-year">2026</span> Demonstração de site institucional.</span>
+            <a href="#inicio">Voltar ao topo <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
