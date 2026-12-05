@@ -414,10 +414,13 @@ section {
 .project-item {
     flex: 1;
     min-width: 0;
+    display: flex;
 }
 
 .project-link {
-    display: block;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
     color: inherit;
     text-decoration: none;
 }
@@ -466,6 +469,9 @@ section {
 }
 
 .project-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
     padding-top: 22px;
 }
 
@@ -490,9 +496,33 @@ section {
 }
 
 .project-info p {
+    margin-bottom: 18px;
     color: var(--texto-suave);
     font-size: 15px;
     line-height: 1.7;
+}
+
+.project-cta {
+    display: inline-flex;
+    align-self: flex-start;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding: 10px 16px;
+    border: 1px solid var(--azul);
+    border-radius: 999px;
+    background: var(--azul);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.project-link:hover .project-cta,
+.project-link:focus-visible .project-cta {
+    transform: translateY(-2px);
+    border-color: var(--azul-claro);
+    background: var(--azul-claro);
 }
 
 .formulario {
@@ -828,7 +858,7 @@ footer .btn-social a {
     }
 
     .project-item {
-        flex-basis: calc(50% - 12px);
+        flex-basis: calc(50% - 16px);
         flex-grow: 0;
     }
 

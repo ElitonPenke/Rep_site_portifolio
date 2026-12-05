@@ -11,6 +11,7 @@ Portfólio pessoal de Eliton Penke, desenvolvido para apresentar projetos, espec
 - Alternância entre tema claro e escuro
 - Formulário de contato integrado ao Gmail
 - Seções de apresentação, especialidades e projetos
+- Demonstração genérica de site para construção em `projetos/construtora/`, com HTML, CSS e JavaScript separados do site principal
 
 ## Tecnologias
 
